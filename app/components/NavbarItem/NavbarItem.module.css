@@ -1,0 +1,35 @@
+.navbarItem {
+  cursor: pointer;
+  display: flex;
+  gap: var(--mantine-spacing-xs);
+  align-items: center;
+  padding: var(--mantine-spacing-xs) var(--mantine-spacing-sm);
+  border-radius: var(--mantine-radius-default);
+
+  > div {
+    gap: var(--mantine-spacing-xs);
+    align-items: baseline;
+  }
+
+  * {
+    color: var(--mantine-primary-color-filled);
+    font-size: var(--mantine-font-size-lg);
+    font-weight: 500;
+  }
+
+  &[data-active="true"] {
+    p {
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: var(--mantine-spacing-xs);
+    }
+  }
+
+  &:hover {
+    background-color: var(--mantine-primary-color-light-hover);
+  }
+}
+
+.dropdown {
+  max-width: 400px;
+}
