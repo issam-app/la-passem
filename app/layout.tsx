@@ -1,6 +1,7 @@
 import "@mantine/core/styles.layer.css";
 import {
   ColorSchemeScript,
+  Container,
   mantineHtmlProps,
   MantineProvider,
 } from "@mantine/core";
@@ -36,6 +37,7 @@ export default function RootLayout({
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <MantineProvider>
+          <Container fluid h={100} bg="red" />
           <Navbar />
           {children}
         </MantineProvider>

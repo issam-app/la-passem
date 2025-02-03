@@ -1,7 +1,6 @@
 import classes from "./NavbarItem.module.css";
 import { usePathname } from "next/navigation";
 import {
-  Group,
   MantineBreakpoint,
   Menu,
   Stack,
@@ -36,10 +35,8 @@ export default function NavbarItem({
             visibleFrom={visibleFrom}
           >
             {icon}
-            <Group>
-              <Text>{title}</Text>
-              <CaretDown size={10} />
-            </Group>
+            <Text>{title}</Text>
+            <CaretDown size={20} />
           </UnstyledButton>
         </Menu.Target>
         <Menu.Dropdown className={classes.dropdown}>

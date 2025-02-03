@@ -6,6 +6,11 @@ export default function Home() {
   return (
     <Flex direction="column">
       <Welcome />
+      <Welcome />
+      <Welcome />
+      <Welcome />
+      <Welcome />
+      <Welcome />
       <ColorSchemeToggle />
     </Flex>
   );

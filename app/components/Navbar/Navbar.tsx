@@ -1,4 +1,5 @@
 "use client";
+
 import classes from "./Navbar.module.css";
 
 import {
@@ -7,7 +8,6 @@ import {
   Handshake,
   Heart,
   IdentificationBadge,
-  ImageBroken,
   List,
   MapTrifold,
   MaskHappy,
@@ -19,10 +19,13 @@ import {
   Signature,
   SneakerMove,
   TShirt,
+  Image,
 } from "@phosphor-icons/react";
-import { ActionIcon, Group } from "@mantine/core";
+import { ActionIcon, Group, Modal, NavLink } from "@mantine/core";
 
 import NavbarItem from "../NavbarItem/NavbarItem";
+import { useDisclosure } from "@mantine/hooks";
+import { usePathname } from "next/navigation";
 
 const items = [
   {
@@ -102,7 +105,7 @@ const items = [
   {
     href: "/medias",
     title: "Médias",
-    icon: <ImageBroken size={24} />,
+    icon: <Image size={24} alt="" />,
   },
   {
     href: "/contacts",
@@ -112,14 +115,50 @@ const items = [
 ];
 
 export default function Navbar() {
+  const [opened, { open, close }] = useDisclosure(false);
+  const path = usePathname();
+
   return (
-    <Group component="nav" className={classes.navbar}>
-      {items.map((item) => (
-        <NavbarItem key={item.title} {...item} visibleFrom="sm" />
-      ))}
-      <ActionIcon hiddenFrom="sm" variant="subtle">
-        <List size={24} />
-      </ActionIcon>
-    </Group>
+    <>
+      <Group component="nav" className={classes.navbar}>
+        {items.map((item) => (
+          <NavbarItem key={item.title} {...item} visibleFrom="sm" />
+        ))}
+        <ActionIcon hiddenFrom="sm" variant="subtle" onClick={open}>
+          <List size={24} />
+        </ActionIcon>
+      </Group>
+      <Modal
+        opened={opened}
+        withCloseButton
+        onClose={close}
+        fullScreen
+        radius={0}
+        transitionProps={{ transition: "fade", duration: 200 }}
+      >
+        {items.map((item) => (
+          <NavLink
+            href={item.href}
+            active={path === item.href}
+            key={item.title}
+            label={item.title}
+            leftSection={item.icon}
+            childrenOffset={28}
+          >
+            {item.children?.map((child) => (
+              <NavLink
+                active={path === child.href}
+                color="blue"
+                href={child.href}
+                key={child.title}
+                label={child.title}
+                leftSection={child.icon}
+                childrenOffset={28}
+              />
+            ))}
+          </NavLink>
+        ))}
+      </Modal>
+    </>
   );
 }

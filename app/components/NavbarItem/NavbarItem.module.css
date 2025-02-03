@@ -6,11 +6,6 @@
   padding: var(--mantine-spacing-xs) var(--mantine-spacing-sm);
   border-radius: var(--mantine-radius-default);
 
-  > div {
-    gap: var(--mantine-spacing-xs);
-    align-items: baseline;
-  }
-
   * {
     color: var(--mantine-primary-color-filled);
     font-size: var(--mantine-font-size-lg);
