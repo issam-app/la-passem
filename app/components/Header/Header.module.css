@@ -1,0 +1,39 @@
+.header {
+    padding: var(--mantine-spacing-lg);
+    display: flex;
+    justify-content: center;
+    gap: var(--mantine-spacing-xl);
+
+    > div {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    h1, h2 {
+        font-family: var(--font-walter-turncoat);
+        text-align: center;
+    }
+
+    @media (max-width: $mantine-breakpoint-sm) {
+        padding: var(--mantine-spacing-xs);
+        gap: var(--mantine-spacing-xs);
+
+
+        > img {
+            height: 100px;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+        }
+
+        h2 {
+            font-size: 1rem;
+        }
+
+        > div {
+            align-items: start;
+        }
+    }
+}

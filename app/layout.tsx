@@ -1,14 +1,14 @@
 import "@mantine/core/styles.layer.css";
 import {
   ColorSchemeScript,
-  Container,
   mantineHtmlProps,
   MantineProvider,
 } from "@mantine/core";
 
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Walter_Turncoat } from "next/font/google";
 import Navbar from "./components/Navbar/Navbar";
+import Header from "./components/Header/Header";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,6 +18,12 @@ const geistSans = Geist({
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+});
+
+const walterTurncoat = Walter_Turncoat({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-walter-turncoat",
 });
 
 export const metadata: Metadata = {
@@ -35,9 +41,11 @@ export default function RootLayout({
       <head>
         <ColorSchemeScript />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} ${walterTurncoat.variable}`}
+      >
         <MantineProvider>
-          <Container fluid h={100} bg="red" />
+          <Header />
           <Navbar />
           {children}
         </MantineProvider>
