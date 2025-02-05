@@ -1,7 +1,7 @@
 "use client";
 
 import {useEffect, useState} from 'react';
-import {Button, Flex, Group, Image, Menu, Text, UnstyledButton} from '@mantine/core';
+import {Group, Image, Menu, Text, UnstyledButton} from '@mantine/core';
 import classes from './LanguageSwitcherButton.module.css';
 import {CaretDown} from "@phosphor-icons/react";
 
