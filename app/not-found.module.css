@@ -10,7 +10,7 @@
 .image {
     position: absolute;
     inset: 0;
-    opacity: 0.75;
+    opacity: 0.70;
     color: var(--mantine-color-gray-0);
 }
 
