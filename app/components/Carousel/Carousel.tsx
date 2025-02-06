@@ -1,5 +1,5 @@
 import classes from "./Carousel.module.css"
-import {Center, Container, Paper, Space, Title} from "@mantine/core";
+import {Center, Container, Space, Title} from "@mantine/core";
 import {Carousel} from "@mantine/carousel";
 import ActuItem from "@/app/components/ActuItem/ActuItem";
 

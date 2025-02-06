@@ -1,6 +1,6 @@
 "use client";
 import classes from "./page.module.css"
-import {Center, Container, Flex, Space, Stack} from "@mantine/core";
+import {Center, Container, Flex, Stack} from "@mantine/core";
 import MultiLingualParagraph from "@/app/components/MultilingualParagraph/MultilingualParagraph";
 import ActuCarousel from "@/app/components/Carousel/Carousel";
 
@@ -108,7 +108,7 @@ export default function Home() {
                 <MultiLingualParagraph {...data.paragraphs[0]} />
             </Container>
         </Container>
-        <img src={"./banner1.jpg"} style={{objectPosition: "0 30%"}} className={classes.banner}/>
+        <img alt="" src={"./banner1.jpg"} style={{objectPosition: "0 30%"}} className={classes.banner}/>
         <Container fluid className={classes.sectionBlue}>
             <Container className={classes.container} fluid>
                 <MultiLingualParagraph {...data.paragraphs[1]} />
@@ -119,12 +119,12 @@ export default function Home() {
                 <Center style={{flex: 2}} m={"xl"}>
                     <MultiLingualParagraph {...data.paragraphs[2]} />
                 </Center>
-                <img src={"./temoins.jpg"} className={classes.sideImage}/>
+                <img alt="" src={"./temoins.jpg"} className={classes.sideImage}/>
             </Flex>
         </Container>
         <Container fluid className={classes.sectionBlue}>
             <Flex direction={{base: "column", md: "row"}} align={"center"}>
-                <img src={"./korrika.jpg"} className={classes.sideImage}/>
+                <img alt="" src={"./korrika.jpg"} className={classes.sideImage}/>
                 <Center style={{flex: 1}} m={"xl"}>
                     <MultiLingualParagraph {...data.paragraphs[3]} />
                 </Center>
@@ -135,7 +135,7 @@ export default function Home() {
                 <Center style={{flex: 1}} m={"xl"}>
                     <MultiLingualParagraph {...data.paragraphs[4]} />
                 </Center>
-                <img src={"./la-passem-logo.png"} className={classes.sideImage}/>
+                <img alt="" src={"./la-passem-logo.png"} className={classes.sideImage}/>
             </Flex>
         </Container>
         <Container fluid className={classes.sectionBlue}>
@@ -148,7 +148,7 @@ export default function Home() {
                 <Center style={{flex: 1}} m={"xl"}>
                     <MultiLingualParagraph {...data.paragraphs[6]} />
                 </Center>
-                <img src={"./Flag_of_Occitania.svg"} className={classes.sideImage}/>
+                <img alt="" src={"./Flag_of_Occitania.svg"} className={classes.sideImage}/>
             </Flex>
         </Container>
         <Container fluid className={classes.sectionBlue}>

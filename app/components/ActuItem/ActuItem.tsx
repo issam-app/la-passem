@@ -1,4 +1,4 @@
-import {Flex, Group, Paper, Stack, Text, Title} from "@mantine/core";
+import {Flex, Group, Stack, Text, Title} from "@mantine/core";
 
 import classes from "./ActuItem.module.css"
 
