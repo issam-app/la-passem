@@ -23,7 +23,7 @@ const data = {
             },
             "oc": {
                 "title": "<h1><em>La Passem!</em> mòde d'emplec :</h1>",
-                "text": "<p>Son nom es estat causit per sa dobla significacion :</p><ul><li>passam, corram pel territòri ont la lenga nòstra es parlada !</li><li>passèm lo testimòni, transmetèm la lenga.</li></ul><p><em>La Passem </em>se vòl abans tot e a l'encòp :</p><ul><li>un simbòl : l'urgéncia e la necessitat de la trasmission de la lenga,</li><li>un esplech : per finançar d'iniciativas al benefici de la lenga,</li><li>un escambi : per crear de ligams dins la societat per comunicar e partejar (lo ligam)</li><li>un rencontre : per una fèsta a l'entorn de la lenga.</li></ul>"
+                "text": "<p>Son nom es estat causit per sa dobla significacion :</p><ul><li>passam, corram pel territòri ont la lenga nòstra es parlada !</li><li>passèm lo testimòni, transmetèm la lenga.</li></ul><p><em>La Passem </em>se vòl abans tot e a l'encòp :</p><ul><li>un simbòl : l'urgéncia e la necessitat de la trasmission de la lenga,</li><li>un esplech : per finançar d'iniciativas al benefici de la lenga,</li><li>un escambi : per crear de ligams dins la societat per comunicar e partejar (lo ligam)</li><li>un encontre : per una fèsta a l'entorn de la lenga.</li></ul>"
             }
         },
         {
