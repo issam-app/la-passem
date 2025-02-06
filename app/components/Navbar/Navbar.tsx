@@ -86,8 +86,8 @@ const items = [
                 icon: <SealCheck size={24}/>,
             },
             {
-                href: "/prepausar-una-associacion",
-                title: "Prepausar una associacion",
+                href: "/prepausar-un-parternariat",
+                title: "Prepausar un partenariat",
                 icon: <Signature size={24}/>,
             },
         ],
