@@ -1,19 +1,38 @@
 .text {
     p {
-        font-size: var(--mantine-font-size-xl)
+        font-size: var(--mantine-font-size-xl);
+    }
+
+    @media (max-width: $mantine-breakpoint-sm) {
+        p {
+            font-size: var(--mantine-font-size-lg);
+        }
     }
 
     li {
-        font-size: var(--mantine-font-size-lg)
+        font-size: var(--mantine-font-size-lg);
     }
 }
 
 .title {
     text-align: start;
 
+    h1 {
+        font-size: var(--mantine-h1-font-size);
+        font-weight: var(--mantine-h1-font-weight);
+        line-height: var(--mantine-h1-line-height);
+    }
+
     font-family: var(--font-walter-turncoat);
 
     @media (max-width: $mantine-breakpoint-sm) {
         text-align: center;
+
+        h1 {
+            font-size: var(--mantine-h3-font-size);
+            font-weight: var(--mantine-h3-font-weight);
+            line-height: var(--mantine-h3-line-height);
+        }
+
     }
 }

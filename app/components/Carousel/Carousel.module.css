@@ -1,0 +1,8 @@
+.container {
+    width: min(80%, 1200px);
+    margin: auto;
+
+    @media (max-width: $mantine-breakpoint-sm) {
+        width: 100vw;
+    }
+}

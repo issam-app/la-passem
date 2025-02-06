@@ -6,19 +6,15 @@
     padding: var(--mantine-spacing-xs) var(--mantine-spacing-md);
     border-radius: var(--mantine-radius-md);
     transition: background-color 150ms ease;
-    background-color: var(--mantine-color-white);
+    background-color: rgb(from var(--mantine-color-gray-0) r g b / 50%);
 
-    &[data-expanded] {
-        background-color: var(--mantine-color-gray-0);
-    }
 
     @media (max-width: $mantine-breakpoint-sm) {
         width: 100%;
-        background-color: var(--mantine-color-gray-0);
     }
 
     @mixin hover {
-        background-color: var(--mantine-color-gray-0);
+        background-color: rgb(from var(--mantine-color-gray-0) r g b / 40%);
     }
 }
 

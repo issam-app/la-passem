@@ -29,7 +29,7 @@ export default function MultiLingualParagraph(translations: MultilingualParagrap
     }, [lang, translations]);
 
 
-    return <Stack gap={"xs"}>
+    return <Stack gap={"xl"}>
         <Flex align={"center"} justify={{base: "center", sm: "start"}} gap={"xs"}
               direction={{base: "column", sm: "row"}}
               className={classes.textContent}>

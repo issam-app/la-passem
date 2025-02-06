@@ -1,0 +1,25 @@
+.inner {
+    background-color: var(--mantine-primary-color-1);
+    margin-top: 120px;
+    min-height: 100px;
+    border-top: 1px solid var(--mantine-color-gray-2);
+
+    display: flex;
+    gap: var(--mantine-spacing-xl);
+    justify-content: space-around;
+    align-items: center;
+    padding: var(--mantine-spacing-md) var(--mantine-spacing-md);
+
+    @media (max-width: $mantine-breakpoint-sm) {
+        flex-direction: column;
+    }
+}
+
+.links {
+    color: white;
+
+    @media (max-width: $mantine-breakpoint-sm) {
+        margin-top: var(--mantine-spacing-lg);
+        margin-bottom: var(--mantine-spacing-sm);
+    }
+}

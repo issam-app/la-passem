@@ -1,6 +1,8 @@
 "use client";
-import {Container, Flex} from "@mantine/core";
+import classes from "./page.module.css"
+import {Center, Container, Flex, Space, Stack} from "@mantine/core";
 import MultiLingualParagraph from "@/app/components/MultilingualParagraph/MultilingualParagraph";
+import ActuCarousel from "@/app/components/Carousel/Carousel";
 
 const data = {
     "paragraphs": [
@@ -98,13 +100,67 @@ const data = {
 };
 
 export default function Home() {
-    return (
-        <Container size={"xl"}>
-            <Flex direction="column" gap="xl" p={{base: "sm", sm: "xl"}}>
-                {data.paragraphs.map((paragraph) => (
-                    <MultiLingualParagraph key={paragraph.fr.title} {...paragraph} />
-                ))}
+
+    return (<Stack gap={0} py={"xl"}>
+        <ActuCarousel/>
+        <Container fluid className={classes.section}>
+            <Container className={classes.container} fluid>
+                <MultiLingualParagraph {...data.paragraphs[0]} />
+            </Container>
+        </Container>
+        <img src={"./banner1.jpg"} style={{objectPosition: "0 30%"}} className={classes.banner}/>
+        <Container fluid className={classes.sectionBlue}>
+            <Container className={classes.container} fluid>
+                <MultiLingualParagraph {...data.paragraphs[1]} />
+            </Container>
+        </Container>
+        <Container fluid className={classes.section}>
+            <Flex direction={{base: "column", md: "row"}} align={"center"}>
+                <Center style={{flex: 2}} m={"xl"}>
+                    <MultiLingualParagraph {...data.paragraphs[2]} />
+                </Center>
+                <img src={"./temoins.jpg"} className={classes.sideImage}/>
             </Flex>
         </Container>
-    );
+        <Container fluid className={classes.sectionBlue}>
+            <Flex direction={{base: "column", md: "row"}} align={"center"}>
+                <img src={"./korrika.jpg"} className={classes.sideImage}/>
+                <Center style={{flex: 1}} m={"xl"}>
+                    <MultiLingualParagraph {...data.paragraphs[3]} />
+                </Center>
+            </Flex>
+        </Container>
+        <Container fluid className={classes.section}>
+            <Flex direction={{base: "column", md: "row"}} align={"center"}>
+                <Center style={{flex: 1}} m={"xl"}>
+                    <MultiLingualParagraph {...data.paragraphs[4]} />
+                </Center>
+                <img src={"./la-passem-logo.png"} className={classes.sideImage}/>
+            </Flex>
+        </Container>
+        <Container fluid className={classes.sectionBlue}>
+            <Container className={classes.container} fluid>
+                <MultiLingualParagraph {...data.paragraphs[5]} />
+            </Container>
+        </Container>
+        <Container fluid className={classes.sectionOccitana}>
+            <Flex direction={{base: "column", md: "row"}} align={"center"}>
+                <Center style={{flex: 1}} m={"xl"}>
+                    <MultiLingualParagraph {...data.paragraphs[6]} />
+                </Center>
+                <img src={"./Flag_of_Occitania.svg"} className={classes.sideImage}/>
+            </Flex>
+        </Container>
+        <Container fluid className={classes.sectionBlue}>
+
+            <Container className={classes.container} fluid>
+                <MultiLingualParagraph {...data.paragraphs[7]} />
+            </Container>
+        </Container>
+        <Container fluid className={classes.section}>
+            <Container className={classes.container} fluid>
+                <MultiLingualParagraph {...data.paragraphs[8]} />
+            </Container>
+        </Container>
+    </Stack>);
 }
