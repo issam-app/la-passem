@@ -2,7 +2,7 @@
 
 import classes from './LanguageSwitcherButton.module.css';
 import {useEffect, useState} from 'react';
-import {Center, Image, SegmentedControl} from '@mantine/core';
+import {Center, SegmentedControl} from '@mantine/core';
 
 interface LanguageSwitcherButtonProps {
     onLanguageChangeAction: (language: string) => void;
