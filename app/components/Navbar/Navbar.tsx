@@ -45,12 +45,12 @@ const items = [
             },
             {
                 href: "/comprar-km",
-                title: "Comprar un km",
+                title: "Comprar un km / Acheter un km",
                 icon: <Path size={24}/>,
             },
             {
                 href: "/correr",
-                title: "Córrer",
+                title: "Córrer / Courir",
                 icon: <SneakerMove size={24}/>,
             },
             {
