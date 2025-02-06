@@ -44,8 +44,8 @@ const items = [
                 icon: <MapTrifold size={24}/>,
             },
             {
-                href: "/comprar-km",
-                title: "Comprar un km / Acheter un km",
+                href: "/crompar-km",
+                title: "Crompar un km / Acheter un km",
                 icon: <Path size={24}/>,
             },
             {
@@ -71,8 +71,8 @@ const items = [
         icon: <Heart size={24}/>,
         children: [
             {
-                href: "/aderissetz",
-                title: "Aderissètz / Adhérer",
+                href: "/aderir",
+                title: "Aderir / Adhérer",
                 icon: <IdentificationBadge size={24}/>,
             },
             {

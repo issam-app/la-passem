@@ -2,8 +2,7 @@
 
 import classes from './LanguageSwitcherButton.module.css';
 import {useEffect, useState} from 'react';
-import {Group, Image, Menu, Text, UnstyledButton} from '@mantine/core';
-import {CaretDown} from "@phosphor-icons/react";
+import {Center, Image, SegmentedControl} from '@mantine/core';
 
 const data = [
     {label: 'OC', image: "/Flag_of_Occitania.svg", labelLong: "Occitan"},
@@ -15,41 +14,38 @@ interface LanguageSwitcherButtonProps {
 }
 
 export function LanguageSwitcherButton({onLanguageChangeAction}: LanguageSwitcherButtonProps) {
-    const [opened, setOpened] = useState(false);
-    const [selected, setSelected] = useState(data[0]);
+    // const [opened, setOpened] = useState(false);
+    const [selected, setSelected] = useState("oc");
 
     useEffect(() => {
-        onLanguageChangeAction(selected.label.toLowerCase());
+        onLanguageChangeAction(selected);
     }, [onLanguageChangeAction, selected]);
 
-    const items = data.map((item) => (
-        <Menu.Item
-            leftSection={<Image className={classes.flag} src={item.image} width={18} height={18} alt={"Drapeau"}/>}
-            onClick={() => setSelected(item)}
-            key={item.label}
-        >
-            {item.labelLong}
-        </Menu.Item>
-    ));
-
-    return (
-        <Menu
-            onOpen={() => setOpened(true)}
-            onClose={() => setOpened(false)}
-            radius="md"
-            width="target"
-            withinPortal
-        >
-            <Menu.Target>
-                <UnstyledButton className={classes.control} data-expanded={opened || undefined}>
-                    <Group gap="xs">
-                        <Image className={classes.flag} src={selected.image} width={22} height={22} alt={"Drapeau"}/>
-                        <Text className={classes.label}>{selected.labelLong}</Text>
-                    </Group>
-                    <CaretDown size={16} className={classes.icon}/>
-                </UnstyledButton>
-            </Menu.Target>
-            <Menu.Dropdown>{items}</Menu.Dropdown>
-        </Menu>
-    );
+    return <SegmentedControl
+        onChange={(value) => {
+            setSelected(value)
+        }}
+        data={[
+            {
+                value: 'oc',
+                label: (
+                    <Center style={{gap: 10}}>
+                        <Image className={classes.flag} src={"/Flag_of_Occitania.svg"} width={22} height={22}
+                               alt={"Drapeau"}/>
+                        <span>Occitan</span>
+                    </Center>
+                ),
+            },
+            {
+                value: 'fr',
+                label: (
+                    <Center style={{gap: 10}}>
+                        <Image className={classes.flag} src={"/Flag_of_France.svg"} width={22} height={22}
+                               alt={"Drapeau"}/>
+                        <span>Français</span>
+                    </Center>
+                ),
+            },
+        ]}
+    />;
 }
