@@ -72,7 +72,7 @@ const items = [
         children: [
             {
                 href: "/aderissetz",
-                title: "Aderissètz",
+                title: "Aderissètz / Adhérer",
                 icon: <IdentificationBadge size={24}/>,
             },
             {
