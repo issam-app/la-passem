@@ -16,6 +16,7 @@ export function LanguageSwitcherButton({onLanguageChangeAction}: LanguageSwitche
     }, [onLanguageChangeAction, selected]);
 
     return <SegmentedControl
+        miw={250}
         onChange={(value) => {
             setSelected(value)
         }}
@@ -24,8 +25,8 @@ export function LanguageSwitcherButton({onLanguageChangeAction}: LanguageSwitche
                 value: 'oc',
                 label: (
                     <Center style={{gap: 10}}>
-                        <Image className={classes.flag} src={"/Flag_of_Occitania.svg"} width={22} height={22}
-                               alt={"Drapeau"}/>
+                        <img className={classes.flag} src={"/Flag_of_Occitania.svg"} width={30} height={22}
+                             alt={"Drapeau"}/>
                         <span>Occitan</span>
                     </Center>
                 ),
@@ -34,8 +35,8 @@ export function LanguageSwitcherButton({onLanguageChangeAction}: LanguageSwitche
                 value: 'fr',
                 label: (
                     <Center style={{gap: 10}}>
-                        <Image className={classes.flag} src={"/Flag_of_France.svg"} width={22} height={22}
-                               alt={"Drapeau"}/>
+                        <img className={classes.flag} src={"/Flag_of_France.svg"} width={30} height={22}
+                             alt={"Drapeau"}/>
                         <span>Français</span>
                     </Center>
                 ),
