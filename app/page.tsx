@@ -100,7 +100,6 @@ const data = {
 };
 
 export default function Home() {
-
     return (<Stack gap={0} py={"xl"}>
         <ActuCarousel/>
         <Container fluid className={classes.section}>
