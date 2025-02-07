@@ -1,5 +1,17 @@
 import classes from "./Carousel.module.css"
-import {Center, Container, Flex, Space, Title, Image, Stack, Text, useMatches} from "@mantine/core";
+import {
+    Center,
+    Container,
+    Flex,
+    Space,
+    Title,
+    Image,
+    Stack,
+    Text,
+    useMatches,
+    useMantineTheme,
+    getGradient
+} from "@mantine/core";
 import {Carousel} from "@mantine/carousel";
 import ActuItem from "@/app/components/ActuItem/ActuItem";
 
@@ -70,13 +82,15 @@ export default function ActuCarousel() {
         sm: true,
     });
 
+    const theme = useMantineTheme();
+
     return (
         <Carousel
             withIndicators
             withControls={showControls}
             height={270}
             loop
-            bg={"blue.0"}
+            bg={getGradient({deg: 150, from: 'blue.4', to: 'blue.0'}, theme)}
             controlSize={40}
             controlsOffset={"xl"}
             includeGapInSize={true}
