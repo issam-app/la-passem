@@ -18,8 +18,8 @@ export default function Page() {
                             L&apos;associacion Ligams Tarn a per tòca d&apos;organizar la corsa relai per la lenga
                             occitana La
                             Passem dins Tarn. Aquesta es ja organizada cada dos ans en Gasconha. S&apos;agís d&apos;una
-                            corsa o de
-                            las personas se relèvan 24h/24 en se transmetent lo ligam ( lo ligam) coma nos transmetèm
+                            corsa ont de personas se relèvan 24o/24 en se transmetent lo ligam coma nos
+                            transmetèm
                             una lenga. Los quilomètres son venduts per tal de recoltar de fonzes que finançaràn de
                             projèctes ligats a la transmission de la lenga occitana.
                         </Text>
@@ -45,8 +45,8 @@ export default function Page() {
                     <Text size={"xl"} ta={"start"}>
                         L&apos;association Ligams Tarn a pour but d&apos;organiser la course relais pour la langue
                         occitane La Passem dans le Tarn. Celle-ci est déjà organisée tous les deux ans en Gascogne. Il
-                        s&apos;agit d&apos;une course ou des personnes se relaient 24h/24 en se transmettant le ligam (
-                        le lien)
+                        s&apos;agit d&apos;une course où des personnes se relaient 24h/24 en se transmettant le ligam
+                        (le lien)
                         comme on se transmet une langue. Les kilomètres sont vendus afin de récolter des fonds qui
                         financeront des projets liés à la transmission de la langue occitane.
                     </Text>

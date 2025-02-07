@@ -13,8 +13,8 @@ export default function Page() {
                 if (lang == "oc") {
                     return (<Stack gap="lg" align="start" w={"100%"}>
                             <Text size={"lg"} ta={"start"}>
-                                <Text span fw={"bold"}>Mefi !</Text> Pas de mandadis postal. Son a recuperar dins Tarn (
-                                Contactatz-nos per una autra vila)
+                                <Text span fw={"bold"}>Mefi !</Text> Pas de mandadis postal. Son a recuperar dins Tarn
+                                (Contactatz-nos per una autra vila)
                             </Text>
                             <Text size={"lg"}>
                                 Vilas disponiblas : Castras, Albi, Sant Sulpici, La Vaur, Galhac, L&apos;Isla

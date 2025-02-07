@@ -7,10 +7,11 @@ import Image from "next/image";
 import {Envelope} from "@phosphor-icons/react";
 
 export default function Page() {
+
     return <Container pt={"xl"} fluid className={classes.container}>
         <MultilingualCustom
-            titleOc={"Rejoigneza las équipas"}
-            titleFr={"Rejoignez les équipes"}
+            titleOc={"Rejonhetz las nostras equipas"}
+            titleFr={"Rejoignez nos équipes"}
             renderFunc={function (lang) {
                 if (lang == "oc") {
                     return (<>

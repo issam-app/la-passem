@@ -9,7 +9,7 @@ export default function Header() {
                 src="/la-passem-logo.png"
                 alt="Logo La Passem! Tarn"
                 width={0}
-                height={200}
+                height={80}
                 sizes="100vw"
                 style={{width: "auto"}}
             />

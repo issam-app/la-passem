@@ -1,6 +1,6 @@
 import "@mantine/core/styles.layer.css";
 import '@mantine/carousel/styles.css';
-import {ColorSchemeScript, Flex, mantineHtmlProps, MantineProvider,} from "@mantine/core";
+import {ColorSchemeScript, mantineHtmlProps, MantineProvider,} from "@mantine/core";
 
 import type {Metadata} from "next";
 import {Geist, Geist_Mono, Walter_Turncoat} from "next/font/google";
@@ -43,14 +43,14 @@ export default function RootLayout({
             className={`${geistSans.variable} ${geistMono.variable} ${walterTurncoat.variable}`}
         >
         <MantineProvider>
-            <Flex direction={"column"} mih={"100dvh"} maw={"100vw"} style={{overflow: "hidden"}}>
-                <Header/>
-                <Navbar/>
-                <div style={{flexGrow: 1}}>
-                    {children}
-                </div>
-                <Footer/>
-            </Flex>
+            {/*<Flex direction={"column"} mih={"100dvh"} maw={"100vw"} style={{overflow: "hidden"}}>*/}
+            <Header/>
+            <Navbar/>
+            <div style={{flexGrow: 1}}>
+                {children}
+            </div>
+            <Footer/>
+            {/*</Flex>*/}
         </MantineProvider>
         </body>
         </html>
