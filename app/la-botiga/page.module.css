@@ -3,8 +3,3 @@
     width: min(80%, 1200px);
     margin: auto;
 }
-
-.section {
-    padding: 100px var(--mantine-spacing-xl);
-    width: 100%;
-}
