@@ -43,7 +43,7 @@ export default function RootLayout({
             className={`${geistSans.variable} ${geistMono.variable} ${walterTurncoat.variable}`}
         >
         <MantineProvider>
-            <Flex direction={"column"} mih={"100dvh"}>
+            <Flex direction={"column"} mih={"100dvh"} maw={"100vw"} style={{overflow: "hidden"}}>
                 <Header/>
                 <Navbar/>
                 <div style={{flexGrow: 1}}>

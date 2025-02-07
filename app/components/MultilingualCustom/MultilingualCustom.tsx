@@ -16,7 +16,7 @@ export default function MultilingualCustom({titleOc, titleFr, renderFunc}: Multi
     const [lang, setLang] = useState("oc");
 
 
-    return <Stack gap={"xl"} align={"center"}>
+    return <Stack gap={"xl"} align={"start"}>
         <Flex align={"center"} justify={{base: "center", sm: "start"}} gap={"xs"}
               direction={{base: "column", sm: "row"}}
               className={classes.textContent}>
