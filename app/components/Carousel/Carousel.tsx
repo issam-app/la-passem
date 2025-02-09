@@ -52,29 +52,44 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
       p={"xl"}
       h={"100%"}
       justify={"space-between"}
+      align={"center"}
       direction={{ base: "column", sm: "row" }}
     >
-      <Image visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
+      <Image h={"85%"} visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
       <Group
+        h="100%"
         visibleFrom={"sm"}
         justify={"center"}
         align={"center"}
         wrap={"wrap"}
+        gap={"xl"}
       >
-        <Image src={image} h="100%" alt={"Image Actu"} />
-        <ScrollArea.Autosize mah="100%" maw={350}>
-          <Text size={"md"}>{text}</Text>
-        </ScrollArea.Autosize>
-        <Button
-          component={"a"}
-          href={buttonLink}
-          target={"_blank"}
-          variant={"light"}
-          color={"white"}
-          radius={"xl"}
-        >
-          {button}
-        </Button>
+        <Image src={image} h="80%" alt={"Image Actu"} />
+        <Stack h="100%" justify={"center"} align={"center"}>
+          <ScrollArea.Autosize mah="70%" maw={400}>
+            <Text ta="center" size={"md"}>
+              {text}
+            </Text>
+          </ScrollArea.Autosize>
+          <Button
+            component={"a"}
+            href={buttonLink}
+            target={"_blank"}
+            variant={"light"}
+            color={"white"}
+            radius={"xl"}
+            styles={{
+              root: {
+                background: "white",
+              },
+              label: {
+                color: "var(--mantine-color-blue-9)",
+              },
+            }}
+          >
+            {button}
+          </Button>
+        </Stack>
       </Group>
       <Stack hiddenFrom={"sm"} justify={"center"} align={"center"} h="100%">
         <Image
@@ -97,12 +112,20 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
             variant={"light"}
             color={"white"}
             radius={"xl"}
+            styles={{
+              root: {
+                background: "white",
+              },
+              label: {
+                color: "var(--mantine-color-blue-9)",
+              },
+            }}
           >
             {button}
           </Button>
         )}
       </Stack>
-      <Image visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
+      <Image h={"85%"} visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
     </Flex>
   );
 }
