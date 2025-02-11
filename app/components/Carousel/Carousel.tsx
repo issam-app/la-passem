@@ -55,7 +55,13 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
       align={"center"}
       direction={{ base: "column", sm: "row" }}
     >
-      <Image h={"85%"} visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
+      <Image
+        h={"85%"}
+        w={"auto"}
+        visibleFrom={"sm"}
+        src={"/runner.png"}
+        alt={"Runner"}
+      />
       <Group
         h="100%"
         visibleFrom={"sm"}
@@ -64,8 +70,8 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         wrap={"wrap"}
         gap={"xl"}
       >
-        <Image src={image} h="80%" alt={"Image Actu"} />
-        <Stack h="100%" justify={"center"} align={"center"}>
+        <Image src={image} h="80%" w={"auto"} alt={"Image Actu"} />
+        <Stack h="100%" w={"auto"} justify={"center"} align={"center"}>
           <ScrollArea.Autosize mah="70%" maw={400}>
             <Text ta="center" size={"md"}>
               {text}
@@ -125,7 +131,13 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
           </Button>
         )}
       </Stack>
-      <Image h={"85%"} visibleFrom={"sm"} src={"/runner.png"} alt={"Runner"} />
+      <Image
+        h={"85%"}
+        w={"auto"}
+        visibleFrom={"sm"}
+        src={"/runner.png"}
+        alt={"Runner"}
+      />
     </Flex>
   );
 }
