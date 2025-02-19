@@ -37,8 +37,8 @@ export default function Page() {
             <>
               <Text size={"lg"}>
                 De Saint Sulpice à Albi en passant par Castres, voici le
-                parcours de La Passem, la course relais pour l'occitan, dans le
-                Tarn les 23 et 24 mai 2025.
+                parcours de La Passem, la course relais pour l&apos;occitan,
+                dans le Tarn les 23 et 24 mai 2025.
               </Text>
               <Image
                 src={"/carte.jpg"}
