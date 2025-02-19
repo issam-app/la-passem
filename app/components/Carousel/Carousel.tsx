@@ -19,23 +19,24 @@ const actus = [
     text: "Aidez-nous en précommandant un t-shirt La Passem Tarn.(ligamstarn@gmail.com)",
     image: "https://i.imgur.com/Bqo5KTd.png",
     button: "Pré-commander",
-    buttonLink: "https://google.fr",
+    buttonLink:
+      "https://www.helloasso.com/associations/ligams-tarn/boutiques/aderir-e-crompar-un-camiset",
   },
   {
-    title: "Los bus de cap a l’arribada be son disponibles !",
-    text: "Réservez votre place de bus pour l’arrivée de la Passem à Mont-de-Marsan, 10€/adulte ou 5€/enfant",
+    title: "Devenir Bénévole",
+    text: "Participez à un projet sportif et culturel pour la transmission de la langue et de la culture occitane !",
     image:
-      "https://lapassem.com/wp-content/uploads/2024/03/Bus-Ligams-image.png",
-    button: "Réserver",
-    buttonLink: "#",
+      "https://scontent-cdg4-2.xx.fbcdn.net/v/t39.30808-6/469412240_9694282190598079_907425318070365896_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=q2xHwqNv35gQ7kNvgEW9BKY&_nc_oc=AdgcVykBzQuOiBqQ7dFsfJ1j2mQHct2R5PtpQ9efB00umVP2BRuBgCf7rK55gZ3jMVjTRiGiw4kiC2T6rnbE47F5&_nc_zt=23&_nc_ht=scontent-cdg4-2.xx&_nc_gid=AXNSe5Hd8fI29EaA61wk7kb&oh=00_AYAZeRCJCZ4OH3tD0IjBzkPUfIrCJPMsvVnZxK4Hz2DoQQ&oe=67BBC961",
+    button: "Devenir Bénévole",
+    buttonLink:
+      "https://www.facebook.com/groups/1588230955276025/permalink/1752892675476518/",
   },
   {
-    title: "Ajudatz Ligams mercés aus Tookets !",
-    text: "Vous êtes client sociétaire du Crédit Agricole Pyrénées Gascogne ? Vous pouvez aider Ligams en distribuant vos Tookets à l’association !",
-    image:
-      "https://lapassem.com/wp-content/uploads/2024/03/Logo-Tookets-grand-555x355.png",
-    button: "Tookets",
-    buttonLink: "#",
+    title: "La carte",
+    text: "De Saint Sulpice à Albi en passant par Castres, voici le parcours de La Passem, la course relais pour l'occitan, dans le Tarn les 23 et 24 mai 2025.",
+    image: "https://i.imgur.com/XnpgiU3.jpeg",
+    button: "Découvrir La carte",
+    buttonLink: "/la-carta",
   },
 ];
 
@@ -51,7 +52,7 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
     <Flex
       p={"xl"}
       h={"100%"}
-      justify={"space-between"}
+      justify={{ base: "center", sm: "space-between" }}
       align={"center"}
       direction={{ base: "column", sm: "row" }}
     >
@@ -80,7 +81,7 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
           <Button
             component={"a"}
             href={buttonLink}
-            target={"_blank"}
+            target={buttonLink?.startsWith("/") ? "_self" : "_blank"}
             variant={"light"}
             color={"white"}
             radius={"xl"}
@@ -98,14 +99,9 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         </Stack>
       </Group>
       <Stack hiddenFrom={"sm"} justify={"center"} align={"center"} h="100%">
-        <Image
-          src={image}
-          w={text && button ? "50%" : "100%"}
-          style={{ flexGrow: 1 }}
-          alt={"Image Actu"}
-        />
+        <Image src={image} h="10%" style={{ flexGrow: 1 }} alt={"Image Actu"} />
         {text && (
-          <ScrollArea.Autosize style={{ flexGrow: 1 }}>
+          <ScrollArea.Autosize>
             <Text size={"md"}>{text}</Text>
           </ScrollArea.Autosize>
         )}
@@ -114,7 +110,7 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
             mih={36}
             component={"a"}
             href={buttonLink}
-            target={"_blank"}
+            target={buttonLink.startsWith("/") ? "_self" : "_blank"}
             variant={"light"}
             color={"white"}
             radius={"xl"}
@@ -199,7 +195,7 @@ export default function ActuCarousel() {
         onMouseEnter={mobileAutoplay.current.stop}
         onMouseLeave={mobileAutoplay.current.reset}
         withControls={showControls}
-        height={350}
+        height={500}
         loop
         bg="linear-gradient(180deg, #248BE6 0%, #D6F3FF 100%);"
         controlSize={50}
