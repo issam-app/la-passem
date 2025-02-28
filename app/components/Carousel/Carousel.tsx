@@ -25,8 +25,7 @@ const actus = [
   {
     title: "Devenir Bénévole",
     text: "Participez à un projet sportif et culturel pour la transmission de la langue et de la culture occitane !",
-    image:
-      "https://scontent-cdg4-2.xx.fbcdn.net/v/t39.30808-6/469412240_9694282190598079_907425318070365896_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=q2xHwqNv35gQ7kNvgEW9BKY&_nc_oc=AdgcVykBzQuOiBqQ7dFsfJ1j2mQHct2R5PtpQ9efB00umVP2BRuBgCf7rK55gZ3jMVjTRiGiw4kiC2T6rnbE47F5&_nc_zt=23&_nc_ht=scontent-cdg4-2.xx&_nc_gid=AXNSe5Hd8fI29EaA61wk7kb&oh=00_AYAZeRCJCZ4OH3tD0IjBzkPUfIrCJPMsvVnZxK4Hz2DoQQ&oe=67BBC961",
+    image: "https://i.imgur.com/np67KLY.jpeg",
     button: "Devenir Bénévole",
     buttonLink:
       "https://www.facebook.com/groups/1588230955276025/permalink/1752892675476518/",
