@@ -20,6 +20,7 @@ import {
     SneakerMove,
     TShirt,
     Image,
+    UsersThree,
 } from "@phosphor-icons/react";
 import {ActionIcon, Group, Modal, NavLink} from "@mantine/core";
 
@@ -79,6 +80,11 @@ const items = [
                 href: "/far-un-don",
                 title: "Far un don",
                 icon: <HandCoins size={24}/>,
+            },
+            {
+                href: "/venir-benevol",
+                title: "Venir benevòl",
+                icon: <UsersThree size={24}/>,
             },
             {
                 href: "/rejonhetz-las-nostras-equipas",
