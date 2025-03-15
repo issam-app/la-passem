@@ -15,8 +15,8 @@ export default function Page() {
                 if (lang == "oc") {
                     return (<>
                         <Text size={"xl"} ta={"start"}>
-                            La corsa La Passem passarà per Tarn los 23 e 24 de mai de 2025. Per aquò aurem besonh de benevòls amb tota mena de competéncias : assegurar la securitat de la corsa, menar de veïculs, far l'animacion de la corsa en occitan ...
-                            Mercés d'emplenar aquel formulari en indicant TOTAS las vòstras competéncias e las vòstras disponibilitats pendent la corsa e tanben abans.
+                            La corsa La Passem passarà per Tarn los 23 e 24 de mai de 2025. Per aquò aurem besonh de benevòls amb tota mena de competéncias : assegurar la securitat de la corsa, menar de veïculs, far l&apos;animacion de la corsa en occitan...
+                            Mercés d&apos;emplenar aquel formulari en indicant TOTAS las vòstras competéncias e las vòstras disponibilitats pendent la corsa e tanben abans.
                         </Text>
                         <Center w={"100%"}>
                             <Button component={"a"}
@@ -38,7 +38,7 @@ export default function Page() {
 
                 return (<>
                     <Text size={"xl"} ta={"start"}>
-                        La course La Passem traversera le Tarn les 23 et 24 mai 2025. Pour cela nous aurons besoin de bénévoles avec toutes sortes de compétences : assurer la sécurité de la course,  conduire des véhicules, faire l'animation de la course en occitan ...
+                        La course La Passem traversera le Tarn les 23 et 24 mai 2025. Pour cela nous aurons besoin de bénévoles avec toutes sortes de compétences : assurer la sécurité de la course,  conduire des véhicules, faire l&apos;animation de la course en occitan ...
                         Merci de remplir ce formulaire en indiquant TOUTES vos compétences et vos disponibilités pendant la course et aussi avant.
                     </Text>
                     <Center w={"100%"}>
