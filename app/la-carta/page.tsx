@@ -3,7 +3,6 @@
 import classes from "./page.module.css";
 import { Container, Text } from "@mantine/core";
 import MultilingualCustom from "@/app/components/MultilingualCustom/MultilingualCustom";
-import Image from "next/image";
 
 export default function Page() {
   return (
@@ -19,16 +18,7 @@ export default function Page() {
                   De Sant Sulpici a Albi en passar per Castras, aquí lo percors
                   de La Passem dins Tarn los 23 e 24 de mai de 2025.
                 </Text>
-                <Image
-                  src={"/carte.jpg"}
-                  alt={"La carte"}
-                  width={2480}
-                  height={3509}
-                  style={{
-                    width: "100%",
-                    height: "auto",
-                  }}
-                />
+                <iframe src="https://www.google.com/maps/d/embed?mid=1NCIi4MiSJvfyU-Ih2b72NUR_IfQhuKk&ehbc=2E312F" width="100%" height="800"></iframe>
               </>
             );
           }
@@ -40,16 +30,7 @@ export default function Page() {
                 parcours de La Passem, la course relais pour l&apos;occitan,
                 dans le Tarn les 23 et 24 mai 2025.
               </Text>
-              <Image
-                src={"/carte.jpg"}
-                alt={"La carte"}
-                width={2480}
-                height={3509}
-                style={{
-                  width: "100%",
-                  height: "auto",
-                }}
-              />
+              <iframe src="https://www.google.com/maps/d/embed?mid=1NCIi4MiSJvfyU-Ih2b72NUR_IfQhuKk&ehbc=2E312F" width="100%" height="800"></iframe>
             </>
           );
         }}
