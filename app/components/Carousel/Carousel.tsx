@@ -15,6 +15,14 @@ import { useRef } from "react";
 
 const actus = [
   {
+    title: "La vente des KM Passem Tarn est ouverte !",
+    text: "Obtenez un km et valorisez la langue occitane!",
+    image: "https://i.imgur.com/TRTlGXL.png",
+    button: "Donner pour un km",
+    buttonLink:
+      "https://www.helloasso.com/associations/ligams-tarn/boutiques/crompas-de-km-la-passem-tarn-2025-achat-de-km-la-passem-tarn-2025",
+  }, 
+ {
     title: "On a besoin de vous ! Achetez un t-shirt La Passem Tarn",
     text: "Aidez-nous en précommandant un t-shirt La Passem Tarn.(ligamstarn@gmail.com)",
     image: "https://i.imgur.com/Bqo5KTd.png",
