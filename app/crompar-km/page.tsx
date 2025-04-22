@@ -11,8 +11,8 @@ export default function Page() {
             titleFr="Acheter un km"
             renderFunc={() => {
                 return <Stack style={{ width: "100%" }} align="center" justify="center" gap={"xl"}>
-                    <iframe src="https://www.google.com/maps/d/embed?mid=1NCIi4MiSJvfyU-Ih2b72NUR_IfQhuKk&ehbc=2E312F" width="100%" height="800"></iframe>
                     <iframe id="haWidget" src="https://www.helloasso.com/associations/ligams-tarn/boutiques/crompas-de-km-la-passem-tarn-2025-achat-de-km-la-passem-tarn-2025/widget-vignette" style={{ width: 500, height: 600, border: "none" }} />
+                    <iframe src="https://www.google.com/maps/d/embed?mid=1NCIi4MiSJvfyU-Ih2b72NUR_IfQhuKk&ehbc=2E312F" width="100%" height="800"></iframe>
                 </Stack>
             }}
         />
