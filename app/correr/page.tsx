@@ -15,7 +15,7 @@ export default function Page() {
                 if (lang == "oc") {
                     return (<>
                         <Text size={"xl"} ta={"start"}>
-                        La corsa La Passem traversarà Tarn los 23 e 24 de mai de 2025. Per nos ajudar a organizar mercé d'indicar que volètz corrir dins aquel formulari.
+                        La corsa La Passem traversarà Tarn los 23 e 24 de mai de 2025. Per nos ajudar a organizar mercé d&apos;indicar que volètz corrir dins aquel formulari.
                         </Text>
                         <Center w={"100%"}>
                             <Button component={"a"}
