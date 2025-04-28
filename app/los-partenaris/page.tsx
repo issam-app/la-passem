@@ -2,7 +2,6 @@
 
 import classes from "./page.module.css";
 import { Container, Text } from "@mantine/core";
-import MultilingualCustom from "@/app/components/MultilingualCustom/MultilingualCustom";
 
 const ImagePage = () => {
   return (
