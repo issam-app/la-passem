@@ -1,10 +1,8 @@
 "use client";
 
 import classes from "./page.module.css"
-import { Button, Center, Container, Text } from "@mantine/core";
-import MultilingualCustom from "@/app/components/MultilingualCustom/MultilingualCustom";
-import Image from "next/image";
-import { IdentificationBadge } from "@phosphor-icons/react";
+import { Center, Container, Text } from "@mantine/core";
+import Image from "next/image"
 
 export default function Page() {
     
