@@ -37,7 +37,7 @@ export default function Page() {
 
                 return (<>
                     <Text size={"xl"} ta={"start"}>
-                        La course La Passem traversera le Tarn les 23 et 24 mai 2025. Pour nous aider à organiser merci d'indiquer que vous voulez corrir dans ce formulaire.
+                        La course La Passem traversera le Tarn les 23 et 24 mai 2025. Pour nous aider à organiser merci d&apos;indiquer que vous voulez corrir dans ce formulaire.
                     </Text>
                     <Center w={"100%"}>
                         <Button component={"a"}
