@@ -1,7 +1,7 @@
 "use client";
 
 import classes from "./page.module.css";
-import { Container, Text } from "@mantine/core";
+import { Container } from "@mantine/core";
 
 const ImagePage = () => {
   return (
