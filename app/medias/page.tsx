@@ -46,7 +46,7 @@ export default function Page() {
       </a>
       <br />
       <br />
-      <Text size={"lg"}>Une course relais pour l"occitan dans le tarn partie 1</Text>
+      <Text size={"lg"}>Une course relais pour l&apos;occitan dans le tarn partie 1</Text>
       <a
         href="https://www.francebleu.fr/emissions/qu-es-aquo/une-course-relais-pour-l-occitan-dans-le-tarn-partie-1-7862900?fbclid=IwZXh0bgNhZW0CMTEAYnJpZBEwT3IwNDU5eVEwSzlMUm1BVwEefdHb1RWCkfTzqvHs0qVvxlccsncrbl1hL5V1Fi43oYuoJM6S53TKxTTJdFI_aem_GRf-L6S50lW6OFVGhNepyA"
         target="_blank"
@@ -62,7 +62,7 @@ export default function Page() {
       </a>
       <br />
       <br />
-      <Text size={"lg"}>Une course relais pour l"occitan dans le tarn partie 2</Text>
+      <Text size={"lg"}>Une course relais pour l&apos;occitan dans le tarn partie 2</Text>
       <a
         href="https://www.francebleu.fr/emissions/qu-es-aquo/une-course-relais-pour-l-occitan-dans-le-tarn-partie-2-6721764?fbclid=IwZXh0bgNhZW0CMTEAYnJpZBEwT3IwNDU5eVEwSzlMUm1BVwEeahJ0pflCf1yQoNQ7aWs93SBC0iPczuQfvfMGQT0aTcqEhapylK3-x4qKI4E_aem__PWYx68dule21wudaluqfw"
         target="_blank"
