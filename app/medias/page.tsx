@@ -102,7 +102,7 @@ export default function Page() {
 
     <br />  
     <br />
-    <Text size={"lg"}>Le journal d'ici 20-04-2025</Text>
+    <Text size={"lg"}>Le journal d&apos;ici 20-04-2025</Text>
 
     <Image src={"/media/Le journal d'ici 20-04-2025.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
         maxWidth: "1200px",
