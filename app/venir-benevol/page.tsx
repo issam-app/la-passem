@@ -20,7 +20,7 @@ export default function Page() {
                         </Text>
                         <Center w={"100%"}>
                             <Button component={"a"}
-                                href={"https://docs.google.com/forms/d/e/1FAIpQLSe9TgBAIpkSt7NbDD46fu-PyfasiEh1EHFWhwEDutOaAiINgA/viewform"}
+                                href={"https://docs.google.com/forms/d/e/1FAIpQLScclD5oDCMy3AAlqn8bG6PUai5pGKA4kilAGEPsWN2QRjwtwQ/viewform"}
                                 target={"_blank"} size={"xl"}
                                 leftSection={<IdentificationBadge size={30} />}
                                 variant={"light"}>
@@ -43,7 +43,7 @@ export default function Page() {
                     </Text>
                     <Center w={"100%"}>
                         <Button component={"a"}
-                            href={"https://docs.google.com/forms/d/e/1FAIpQLSe9TgBAIpkSt7NbDD46fu-PyfasiEh1EHFWhwEDutOaAiINgA/viewform"}
+                            href={"https://docs.google.com/forms/d/e/1FAIpQLScclD5oDCMy3AAlqn8bG6PUai5pGKA4kilAGEPsWN2QRjwtwQ/viewform"}
                             target={"_blank"} size={"xl"}
                             leftSection={<IdentificationBadge size={30} />}
                             variant={"light"}>
