@@ -111,7 +111,7 @@ const items = [
     },
     {
         href: "#1",
-        title: "Animations & Cançons",
+        title: "Animacions & Cançons",
         icon: <MusicNote size={24}/>,
         children: [
             
