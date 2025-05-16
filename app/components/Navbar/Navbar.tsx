@@ -124,15 +124,14 @@ const items = [
                 href: "/Cancons",
                 title: "Cançons",
                 icon: <MusicNote size={24}/>,
-            },
-            {
-                href: "/medias",
-                title: "Médias",
-                icon: <Image size={24} alt=""/>,
-            },
+            }
         ],
     },
-    
+    {
+        href: "/medias",
+        title: "Médias",
+        icon: <Image size={24} alt=""/>,
+    },
     {
         href: "/contacts",
         title: "Contacts",
