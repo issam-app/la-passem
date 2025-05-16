@@ -10,24 +10,32 @@ export default function Page() {
     <Text size={"xl"} ta={"start"}>
     
     </Text>
-    
+   
     <Center w={"100%"}>
-        <Image src={"/animation/animation_0.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
-            maxWidth: "1200px",
-            height: "auto",
-        }} />
-    </Center>    <Center w={"100%"}>
-        <Image src={"/animation/animation_1.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
+        <Image src={"/animation/animation_1.jpg"} alt={""} width={1876} height={1372} style={{
             maxWidth: "1200px",
             height: "auto",
         }} />
     </Center>    
     <Center w={"100%"}>
-        <Image src={"/animation/animation_2.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
+        <Image src={"/animation/animation_2.jpg"} alt={""} width={1876} height={1372} style={{
             maxWidth: "1200px",
             height: "auto",
         }} />
     </Center>
+    <Center w={"100%"}>
+        <Image src={"/animation/animation_3.jpg"} alt={""} width={1876} height={1372} style={{
+            maxWidth: "1200px",
+            height: "auto",
+        }} />
+    </Center>
+    <Center w={"100%"}>
+        <Image src={"/animation/animation_4.jpg"} alt={""} width={1876} height={1372} style={{
+            maxWidth: "1200px",
+            height: "auto",
+        }} />
+    </Center>
+    
 
     
     

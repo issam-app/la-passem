@@ -21,6 +21,7 @@ import {
     TShirt,
     Image,
     UsersThree,
+    MusicNote
 } from "@phosphor-icons/react";
 import {ActionIcon, Group, Modal, NavLink} from "@mantine/core";
 
@@ -109,10 +110,29 @@ const items = [
         icon: <TShirt size={24}/>,
     },
     {
-        href: "/medias",
-        title: "Médias",
-        icon: <Image size={24} alt=""/>,
+        href: "#1",
+        title: "Animations & Cançons",
+        icon: <MusicNote size={24}/>,
+        children: [
+            
+            {
+                href: "/animacions",
+                title: "Programa de las animacions",
+                icon: <MaskHappy size={24}/>,
+            },      
+            {
+                href: "/Cancons",
+                title: "Cançons",
+                icon: <MusicNote size={24}/>,
+            },
+            {
+                href: "/medias",
+                title: "Médias",
+                icon: <Image size={24} alt=""/>,
+            },
+        ],
     },
+    
     {
         href: "/contacts",
         title: "Contacts",
