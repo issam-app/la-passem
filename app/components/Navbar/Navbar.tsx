@@ -129,7 +129,7 @@ const items = [
     },
     {
         href: "/medias",
-        title: "Médias",
+        title: "Mèdias",
         icon: <Image size={24} alt=""/>,
     },
     {
