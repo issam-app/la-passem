@@ -39,10 +39,20 @@ export default function Page() {
         <li>felco-creo.org : <a href="https://www.felco-creo.org/23-24-de-mai-de-2025-la-passem-dins-tarn/?fbclid=IwZXh0bgNhZW0CMTEAYnJpZBEwT3IwNDU5eVEwSzlMUm1BVwEeA3EiMI6yMgAFNcLijNk1OqkHECB3C7FyhtUFdHY1VO1J7bkhkYAiuodx-Lc_aem_JF1SH2OLpZA2n-kB2UtsLw" target="_blank" rel="noopener noreferrer">23 24 de mai de 2025 la passem dins tarn </a></li>
         <li>francebleu.fr : <a href="https://www.francebleu.fr/emissions/qu-es-aquo/une-course-relais-pour-l-occitan-dans-le-tarn-partie-1-7862900?fbclid=IwZXh0bgNhZW0CMTEAYnJpZBEwT3IwNDU5eVEwSzlMUm1BVwEefdHb1RWCkfTzqvHs0qVvxlccsncrbl1hL5V1Fi43oYuoJM6S53TKxTTJdFI_aem_GRf-L6S50lW6OFVGhNepyA" target="_blank" rel="noopener noreferrer">Une course relais pour l&apos;occitan dans le tarn partie 1</a></li>
         <li>francebleu.fr : <a href="https://www.francebleu.fr/emissions/qu-es-aquo/une-course-relais-pour-l-occitan-dans-le-tarn-partie-2-6721764?fbclid=IwZXh0bgNhZW0CMTEAYnJpZBEwT3IwNDU5eVEwSzlMUm1BVwEeahJ0pflCf1yQoNQ7aWs93SBC0iPczuQfvfMGQT0aTcqEhapylK3-x4qKI4E_aem__PWYx68dule21wudaluqfw" target="_blank" rel="noopener noreferrer">Une course relais pour l&apos;occitan dans le tarn partie 2</a></li>
+        <li>radiototem : <a href="https://www.radiototem.net/d-aici-d-alai-du-18-05-25-a-08-02" target="_blank" rel="noopener noreferrer">d aici d alai du 180525 a 0802</a></li>
+        <li>cfmradio : <a href="https://www.cfmradio.fr/la-passem-la-course-du-cur-pour-la-langue-occitane" target="_blank" rel="noopener noreferrer">la passem la course du cur pour la langue occitane</a></li>
+        <li>facebook video : <a href="https://www.facebook.com/share/r/15dQXTiseu/ " target="_blank" rel="noopener noreferrer">Per Frodon, correm la Passem !</a></li>
+        <li>facebook video : <a href="https://www.facebook.com/share/v/19LpTVj6F7/ " target="_blank" rel="noopener noreferrer">Sèm ja partits de Carcassona, nos vesèm divendres dins Tarn !</a></li>
         
+             
         </ul>
-      
-    <Text size={"lg"}>ALBI MAG 04-2025</Text>
+        
+        <Text size={"lg"}>ladepeche du jour 20 mai </Text>
+        <Image src={"/media/ladepeche2005.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
+            maxWidth: "600px",
+            height: "auto",
+        }} />
+    <br />    <Text size={"lg"}>ALBI MAG 04-2025</Text>
         <Image src={"/media/ALBI MAG 04-2025.jpg"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
             maxWidth: "600px",
             height: "auto",
