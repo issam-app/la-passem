@@ -39,7 +39,7 @@ export default function NavbarItem({
             <CaretDown size={20} />
           </UnstyledButton>
         </Menu.Target>
-        <Menu.Dropdown className={classes.dropdown}>
+        <Menu.Dropdown className={classes.dropdown} style={{ zIndex: 2000 }}>
           <Stack>
             {children?.map((child) => (
               <UnstyledButton

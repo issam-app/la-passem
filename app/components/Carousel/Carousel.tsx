@@ -14,30 +14,30 @@ import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
 
 const actus = [
-  {
-    title: "La vente des KM Passem Tarn est ouverte !",
-    text: "Obtenez un km et valorisez la langue occitane!",
-    image: "https://i.imgur.com/TRTlGXL.png",
-    button: "Donner pour un km",
-    buttonLink:
-      "https://www.helloasso.com/associations/ligams-tarn/boutiques/crompas-de-km-la-passem-tarn-2025-achat-de-km-la-passem-tarn-2025",
-  }, 
- {
-    title: "On a besoin de vous ! Achetez un t-shirt La Passem Tarn",
-    text: "Aidez-nous en précommandant un t-shirt La Passem Tarn.(ligamstarn@gmail.com)",
-    image: "https://i.imgur.com/Bqo5KTd.png",
-    button: "Pré-commander",
-    buttonLink:
-      "https://www.helloasso.com/associations/ligams-tarn/boutiques/aderir-e-crompar-un-camiset",
-  },
-  {
-    title: "Devenir Bénévole",
-    text: "Participez à un projet sportif et culturel pour la transmission de la langue et de la culture occitane !",
-    image: "https://i.imgur.com/np67KLY.jpeg",
-    button: "Devenir Bénévole",
-    buttonLink:
-      "https://www.facebook.com/groups/1588230955276025/permalink/1752892675476518/",
-  },
+  //   {
+  //     title: "La vente des KM Passem Tarn est ouverte !",
+  //     text: "Obtenez un km et valorisez la langue occitane!",
+  //     image: "https://i.imgur.com/TRTlGXL.png",
+  //     button: "Donner pour un km",
+  //     buttonLink:
+  //       "https://www.helloasso.com/associations/ligams-tarn/boutiques/crompas-de-km-la-passem-tarn-2025-achat-de-km-la-passem-tarn-2025",
+  //   },
+  //  {
+  //     title: "On a besoin de vous ! Achetez un t-shirt La Passem Tarn",
+  //     text: "Aidez-nous en précommandant un t-shirt La Passem Tarn.(ligamstarn@gmail.com)",
+  //     image: "https://i.imgur.com/Bqo5KTd.png",
+  //     button: "Pré-commander",
+  //     buttonLink:
+  //       "https://www.helloasso.com/associations/ligams-tarn/boutiques/aderir-e-crompar-un-camiset",
+  //   },
+  //   {
+  //     title: "Devenir Bénévole",
+  //     text: "Participez à un projet sportif et culturel pour la transmission de la langue et de la culture occitane !",
+  //     image: "https://i.imgur.com/np67KLY.jpeg",
+  //     button: "Devenir Bénévole",
+  //     buttonLink:
+  //       "https://www.facebook.com/groups/1588230955276025/permalink/1752892675476518/",
+  //   },
   {
     title: "La carte",
     text: "De Saint Sulpice à Albi en passant par Castres, voici le parcours de La Passem, la course relais pour l'occitan, dans le Tarn les 23 et 24 mai 2025.",
@@ -151,7 +151,7 @@ export default function ActuCarousel() {
 
   const showControls = useMatches({
     base: false,
-    sm: true,
+    sm: false,
   });
 
   return (
