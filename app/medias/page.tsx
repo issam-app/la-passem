@@ -15,7 +15,7 @@ export default function Page() {
           
         <Title order={3} ta={"left"}>La chaine YouTube</Title>  
         <a
-          href="https://www.youtube.com/channel/UCAOtpdqTo6V0g71JuqH8hNw"
+          href="https://www.youtube.com/@LaPassemTarn"
           target="_blank"
           rel="noopener noreferrer"
           //style={styles.imageLink}

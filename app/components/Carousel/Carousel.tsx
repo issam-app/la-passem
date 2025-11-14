@@ -67,8 +67,8 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         h={"85%"}
         w={"auto"}
         visibleFrom={"sm"}
-        src={"/runner.png"}
-        alt={"Runner"}
+        src={"/bandeau_1.jpg"}
+        alt={"bandeau 1"}
       />
       <Group
         h="100%"
@@ -138,8 +138,8 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         h={"85%"}
         w={"auto"}
         visibleFrom={"sm"}
-        src={"/runner.png"}
-        alt={"Runner"}
+        src={"/bandeau_2.jpg"}
+        alt={"bandeau 2"}
       />
     </Flex>
   );

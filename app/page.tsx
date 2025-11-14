@@ -113,7 +113,7 @@ export default function Home() {
       </Container>
       <img
         alt=""
-        src={"./banner.jpg"}
+        src={"./acuelh_1.jpg"}
         style={{ objectPosition: "0 30%" }}
         className={classes.banner}
       />
@@ -127,7 +127,7 @@ export default function Home() {
           <Center style={{ flex: 2 }} m={"xl"}>
             <MultiLingualParagraph {...data.paragraphs[2]} />
           </Center>
-          <img alt="" src={"./temoins.jpg"} className={classes.sideImage} />
+          <img alt="" src={"./acuelh_ligam.jpg"} className={classes.sideImage} />
         </Flex>
       </Container>
       <Container fluid className={classes.sectionBlue}>

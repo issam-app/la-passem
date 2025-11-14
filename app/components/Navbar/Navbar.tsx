@@ -132,6 +132,11 @@ const items = [
         title: "Mèdias",
         icon: <Image size={24} alt=""/>,
     },
+    /*{
+        href: "/videos",
+        title: "Videos",
+        icon: <Image size={24} alt=""/>,
+    },*/
     {
         href: "/contacts",
         title: "Contacts",

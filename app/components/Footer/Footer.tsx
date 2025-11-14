@@ -3,7 +3,7 @@
 import { ActionIcon, Anchor, Group } from "@mantine/core";
 import classes from "./Footer.module.css";
 import Image from "next/image";
-import { FacebookLogo, InstagramLogo, TiktokLogo } from "@phosphor-icons/react";
+import { FacebookLogo, InstagramLogo, YoutubeLogo } from "@phosphor-icons/react";
 
 const links = [{ link: "#", label: "Mentions Légales" }];
 
@@ -43,9 +43,6 @@ export function Footer() {
         >
           <FacebookLogo size={18} />
         </ActionIcon>
-        {/* <ActionIcon size="lg" color="red" variant="filled" radius="xl">
-          <YoutubeLogo size={18} />
-        </ActionIcon> */}
         <ActionIcon
           component="a"
           href="https://www.instagram.com/lapassemtarn/"
@@ -57,8 +54,15 @@ export function Footer() {
         >
           <InstagramLogo size={18} />
         </ActionIcon>
-        <ActionIcon size="lg" color="indigo" variant="filled" radius="xl">
-          <TiktokLogo size={18} />
+        <ActionIcon
+          component="a"
+          href="https://www.youtube.com/@LaPassemTarn"
+          target="_blank"
+          size="lg"
+          color="red"
+          variant="filled"
+          radius="xl">
+          <YoutubeLogo size={18} />
         </ActionIcon>
       </Group>
 
