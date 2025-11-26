@@ -7,50 +7,26 @@ import Image from "next/image";
 import { IdentificationBadge } from "@phosphor-icons/react";
 
 export default function Page() {
+    const form: string ="https://docs.google.com/forms/d/e/1FAIpQLScclD5oDCMy3AAlqn8bG6PUai5pGKA4kilAGEPsWN2QRjwtwQ/viewform"
+    const img : string ="/"
+    let title: string= "";
     return <Container pt={"xl"} fluid className={classes.container}>
         <MultilingualCustom
-            titleOc={"Correr La Passem Tarn 23-24 de mai de 2025"}
-            titleFr={"Courir La Passem Tarn 23-24 Mai 2025"}
+            titleFr={"La Passem Tarn revient en 2027"}
+            titleOc={"La Passem Tarn torna en 2027"}
             renderFunc={function (lang) {
                 if (lang == "oc") {
-                    return (<>
-                        <Text size={"xl"} ta={"start"}>
-                        La corsa La Passem traversarà Tarn los 23 e 24 de mai de 2025. Per nos ajudar a organizar mercé d&apos;indicar que volètz corrir dins aquel formulari.
-                        </Text>
-                        <Center w={"100%"}>
-                            <Button component={"a"}
-                                href={"https://docs.google.com/forms/d/e/1FAIpQLScclD5oDCMy3AAlqn8bG6PUai5pGKA4kilAGEPsWN2QRjwtwQ/viewform"}
-                                target={"_blank"} size={"xl"}
-                                leftSection={<IdentificationBadge size={30} />}
-                                variant={"light"}>
-                                Emplenar lo formulari
-                            </Button>
-                        </Center>
-                        <Center w={"100%"}>
-                            <Image src={"/benevol.png"} alt={"Venir benevòl"} width={1876} height={1372} style={{
-                                maxWidth: "400px",
-                                height: "auto",
-                            }} />
-                        </Center>
-                    </>);
+                    title= "Se sap avètz prèssa.";
+                } else {
+                    title= "On sait vous avez hâte.";
                 }
 
                 return (<>
-                    <Text size={"xl"} ta={"start"}>
-                        La course La Passem traversera le Tarn les 23 et 24 mai 2025. Pour nous aider à organiser merci d&apos;indiquer que vous voulez corrir dans ce formulaire.
+                    <Text size={"xl"} ta={"start"} children ={title}>
                     </Text>
                     <Center w={"100%"}>
-                        <Button component={"a"}
-                            href={"https://docs.google.com/forms/d/e/1FAIpQLScclD5oDCMy3AAlqn8bG6PUai5pGKA4kilAGEPsWN2QRjwtwQ/viewform"}
-                            target={"_blank"} size={"xl"}
-                            leftSection={<IdentificationBadge size={30} />}
-                            variant={"light"}>
-                            Remplir le formulaire
-                        </Button>
-                    </Center>
-                    <Center w={"100%"}>
-                        <Image src={"/benevol.png"} alt={"Devenir Bénévole"} width={1876} height={1372} style={{
-                            maxWidth: "400px",
+                        <Image src={"/correr.jpg"} alt={"Courrir"} width={1876} height={1372} style={{
+                            maxWidth: "1400px",
                             height: "auto",
                         }} />
                     </Center>

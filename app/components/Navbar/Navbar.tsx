@@ -14,12 +14,15 @@ import {
     Path,
     PersonSimpleRun,
     ProjectorScreenChart,
+    FileDoc,
     Question,
     SealCheck,
     Signature,
     SneakerMove,
     TShirt,
     Image,
+    Newspaper,
+    VideoCamera,
     UsersThree,
     MusicNote
 } from "@phosphor-icons/react";
@@ -40,29 +43,15 @@ const items = [
         title: "Participar",
         icon: <PersonSimpleRun size={24}/>,
         children: [
-            {
-                href: "/la-carta",
-                title: "La carta",
-                icon: <MapTrifold size={24}/>,
-            },
-            {
-                href: "/crompar-km",
-                title: "Crompar un km / Acheter un km",
-                icon: <Path size={24}/>,
-            },
+           
             {
                 href: "/correr",
                 title: "Córrer / Courir",
                 icon: <SneakerMove size={24}/>,
             },
             {
-                href: "/animacions",
-                title: "Animacions",
-                icon: <MaskHappy size={24}/>,
-            },
-            {
                 href: "/prepausar-un-projecte",
-                title: "Prepausar un projècte",
+                title: "Prepausar una animacion",
                 icon: <ProjectorScreenChart size={24}/>,
             },
         ],
@@ -92,11 +81,6 @@ const items = [
                 title: "Rejonhètz las nòstras equipas",
                 icon: <SealCheck size={24}/>,
             },
-            {
-                href: "/prepausar-un-partenariat",
-                title: "Prepausar un partenariat",
-                icon: <Signature size={24}/>,
-            },
         ],
     },
     {
@@ -110,11 +94,20 @@ const items = [
         icon: <TShirt size={24}/>,
     },
     {
-        href: "#1",
-        title: "Animacions & Cançons",
+        href: "#3",
+        title: "Edicion 2025",
         icon: <MusicNote size={24}/>,
         children: [
-            
+            {
+                href: "/AG",
+                title: "Compte rendu AG 2025",
+                icon: <FileDoc size={24}/>,
+            },
+            {
+                href: "/la-carta",
+                title: "La carta 2025",
+                icon: <MapTrifold size={24}/>,
+            },
             {
                 href: "/animacions",
                 title: "Programa de las animacions",
@@ -124,19 +117,19 @@ const items = [
                 href: "/Cancons",
                 title: "Cançons",
                 icon: <MusicNote size={24}/>,
-            }
+            },
+            {
+                href: "/medias",
+                title: "Mèdias",
+                icon: <Newspaper size={24} alt=""/>,
+            },
+            {
+                href: "/videos",
+                title: "Videos",
+                icon: <VideoCamera size={24} alt=""/>,
+            },
         ],
     },
-    {
-        href: "/medias",
-        title: "Mèdias",
-        icon: <Image size={24} alt=""/>,
-    },
-    /*{
-        href: "/videos",
-        title: "Videos",
-        icon: <Image size={24} alt=""/>,
-    },*/
     {
         href: "/contacts",
         title: "Contacts",

@@ -7,8 +7,10 @@ import MultilingualCustom from "@/app/components/MultilingualCustom/Multilingual
 export default function Page() {
   let titre1: string=""
   let titre2: string=""
-  let video1="https://kdrive.infomaniak.com/app/share/1899185/177367c1-e302-4f92-980e-e69f4e877795"
-  let video2="https://kdrive.infomaniak.com/app/share/1899185/177367c1-e302-4f92-980e-e69f4e877795"
+  let video1="https://drive.google.com/file/d/1aRrkx5KzOoa_qA9leAX0qQi0KJmno3oT/preview";
+  let video2="https://drive.google.com/file/d/1VwH4k7YT9vHfaB33sCSBcqMgBzHHPph3/preview";
+  
+
   return (
     <Container pt={"xl"} fluid className={classes.container}>
       <MultilingualCustom
@@ -17,25 +19,31 @@ export default function Page() {
         
         renderFunc={function (lang) {
           if (lang == "oc") {
-            titre1="DETZ conta la PASSEM jorn 1"
-            titre2="DETZ conta la PASSEM jorn 2"
+            titre1="DÈTZ conta la PASSEM jorn 1"
+            titre2="DÈTZ conta la PASSEM jorn 2"
            
           } else {
-            titre1="DETZ raconte la PASSEM jour 1"
-            titre2="DETZ raconte la PASSEM jour 2"
+            titre1="DÈTZ raconte la PASSEM jour 1"
+            titre2="DÈTZ raconte la PASSEM jour 2"
           } 
           return (
             <div style={{ textAlign: "center", padding: "20px" }}>
               <h1>{titre1}</h1>
-              <video
-                width="100%"
-                controls
-                preload="auto"
-                style={{ borderRadius: "8px" }}
-              >
-                <source src={video1} type="video/mp4" />
-                Ton navigateur ne supporte pas la balise vidéo.
-              </video>
+              
+              <iframe
+                src={video1}
+                width="540"
+                height="960"
+                allow="autoplay"
+              ></iframe>
+              <h1>{titre2}</h1>
+              
+              <iframe
+                src={video2}
+                width="540"
+                height="960"
+                allow="autoplay"
+              ></iframe>
             </div>
 
               )
