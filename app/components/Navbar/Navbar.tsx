@@ -77,6 +77,11 @@ const items = [
                 icon: <UsersThree size={24}/>,
             },
             {
+                href: "/prepausar-un-partenariat",
+                title: "Prepausar un partenariat",
+                icon: <Signature size={24}/>,
+            },
+            {
                 href: "/rejonhetz-las-nostras-equipas",
                 title: "Rejonhètz las nòstras equipas",
                 icon: <SealCheck size={24}/>,
@@ -100,12 +105,12 @@ const items = [
         children: [
             {
                 href: "/AG",
-                title: "Compte rendu AG 2025",
+                title: "Compte-rendut AG",
                 icon: <FileDoc size={24}/>,
             },
             {
                 href: "/la-carta",
-                title: "La carta 2025",
+                title: "La carta",
                 icon: <MapTrifold size={24}/>,
             },
             {

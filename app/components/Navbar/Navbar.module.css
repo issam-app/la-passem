@@ -11,7 +11,7 @@
     padding: var(--mantine-spacing-xs) var(--mantine-spacing-sm);
     z-index: 1000;
 
-    @media (min-width: var(--mantine-breakpoint-sm)) {
+    @media (min-width: $mantine-breakpoint-sm) {
         justify-content: center;
     }
 }

@@ -14,14 +14,21 @@ import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
 
 const actus = [
-     {
+    {
+      title: "Videos",
+      text: "Coma èra la passem Tarn?",
+      image: "/DETZ.png",
+      button: "Videos de DETZ",
+      buttonLink:"/videos",
+    },
+    {
        title: "Compte rendu AG 2025",
-       text: "",
+       text: "Se prepara la seguida",
        image: "/depart.jpg",
-       button: "Compte rendu AG 2025",
+       button: "Compte-rendut de l'AG",
        buttonLink:"/AG"    
        
-    },
+    } 
 ];
 
 interface ItemProps {
@@ -172,6 +179,7 @@ export default function ActuCarousel() {
           </Carousel.Slide>
         ))}
       </Carousel>
+
       <Carousel
         hiddenFrom="sm"
         withIndicators

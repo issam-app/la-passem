@@ -4,6 +4,8 @@ import classes from "./page.module.css"
 import { Button, Center, Container, Text} from "@mantine/core";
 import MultilingualCustom from "@/app/components/MultilingualCustom/MultilingualCustom";
 import Image from "next/image";
+import {Envelope} from "@phosphor-icons/react";
+
 
 
 export default function Page() {
@@ -16,21 +18,18 @@ export default function Page() {
             renderFunc={function (lang) {
                 if (lang == "oc") {
                     title= "Es ja possible de preparar vòstras animacions";
-                    buttontxt= "Contactatz la Passem";
+                    buttontxt= "Contactatz-nos!";
                 } else {
                     title= "Il est déjà possible de préparer vos animations";
-                    buttontxt= "Contactez La Passem";
+                    buttontxt= "Contactez nous!";
                 }
 
                 return (<>
                     <Text size={"xl"} ta={"start"} children ={title}>
                     </Text>
                     <Center w={"100%"}>
-                        <Button component={"a"}
-                                href={"/contacts"}
-                                size={"xl"}
-                                variant={"light"}>
-                            {buttontxt}
+                        <Button component={"a"} size={"lg"} href={"/contacts"} leftSection={<Envelope size={30}/>} variant={"light"}>
+                                {buttontxt}
                         </Button>
                     </Center>
                     <Center w={"100%"}>
