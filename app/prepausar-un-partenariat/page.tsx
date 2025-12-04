@@ -24,7 +24,8 @@ export default function Page() {
                 }
 
                 return (<>
-                    <Text size={"xl"} ta={"start"} children ={title}>
+                    <Text size={"xl"} ta={"start"}>
+                        {title}
                     </Text>
                     <Center w={"100%"}>
                         <Button component={"a"} size={"lg"} href={"/contacts"} leftSection={<Envelope size={30}/>} variant={"light"}>
