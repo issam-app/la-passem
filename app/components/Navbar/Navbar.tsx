@@ -22,6 +22,7 @@ import {
     Newspaper,
     VideoCamera,
     UsersThree,
+    UsersFour,
     MusicNote
 } from "@phosphor-icons/react";
 import {ActionIcon, Group, Modal, NavLink} from "@mantine/core";
@@ -104,7 +105,7 @@ const items = [
             {
                 href: "/ApelAProjectes",
                 title: "Apèl a projèctes 2026",
-                icon: <FileDoc size={24}/>,
+                icon: <UsersFour size={24}/>,
             },
             {
                 href: "/AG",
