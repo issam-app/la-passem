@@ -15,6 +15,14 @@ import { useRef } from "react";
 
 const actus = [
     {
+       title: "Apèl a projèctes 2026",
+       text: "Apèl a projèctes 2026",
+       image: "/ApelAProjectes.png",
+       button: "Reglament",
+       buttonLink:"/ApelAProjectes"    
+       
+    } ,
+    {
       title: "Videos",
       text: "Coma èra la passem Tarn?",
       image: "/DETZ.png",
