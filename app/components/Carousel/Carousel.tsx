@@ -105,7 +105,7 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         </Stack>
       </Group>
       <Stack hiddenFrom={"sm"} justify={"center"} align={"center"} h="100%">
-        <Image src={image} h="10%" style={{ flexGrow: 1 }} alt={"Image Actu"} />
+        <Image src={image} h="40%" maw={260} style={{ flexGrow: 1 }} alt={"Image Actu"} />
         {text && (
           <ScrollArea.Autosize>
             <Text size={"md"}>{text}</Text>
@@ -166,7 +166,7 @@ export default function ActuCarousel() {
         visibleFrom="sm"
         withIndicators
         withControls={showControls}
-        height={270}
+        height={600}
         plugins={[autoplay.current]}
         onMouseEnter={autoplay.current.stop}
         onMouseLeave={autoplay.current.reset}
@@ -202,7 +202,7 @@ export default function ActuCarousel() {
         onMouseEnter={mobileAutoplay.current.stop}
         onMouseLeave={mobileAutoplay.current.reset}
         withControls={showControls}
-        height={500}
+        height={520}
         loop
         bg="linear-gradient(180deg, #248BE6 0%, #D6F3FF 100%);"
         controlSize={50}
