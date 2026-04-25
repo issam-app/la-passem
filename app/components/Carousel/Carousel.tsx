@@ -15,6 +15,13 @@ import { useRef } from "react";
 
 const actus = [
     {
+       title: "Bilanç 2025",
+       text: "Lo bilanç verificat de l’edicion 2025 dins lo Tarn.",
+       image: "/doc/bilanc_cover_2025.jpeg",
+       button: "Veire lo bilanç",
+       buttonLink: "/bilanc-2025",
+    },
+    {
        title: "Apèl a projèctes 2026",
        text: "Apèl a projèctes 2026",
        image: "/ApelAProjectes.png",
@@ -36,7 +43,7 @@ const actus = [
        button: "Compte-rendut de l'AG",
        buttonLink:"/AG"    
        
-    } 
+    }
 ];
 
 interface ItemProps {
