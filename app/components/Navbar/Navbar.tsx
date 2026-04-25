@@ -103,6 +103,11 @@ const items = [
         icon: <MusicNote size={24}/>,
         children: [
             {
+                href: "/bilanc-2025",
+                title: "Bilanç 2025",
+                icon: <FileDoc size={24}/>,
+            },
+            {
                 href: "/ApelAProjectes",
                 title: "Apèl a projèctes 2026",
                 icon: <UsersFour size={24}/>,
