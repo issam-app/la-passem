@@ -25,7 +25,7 @@ export default function Page() {
                         </Text>
                         <Center w={"100%"}>
                             <Button component={"a"}
-                                    href={"https://www.helloasso.com/associations/ligams-tarn/adhesions/adesion-partenariat-2025-2026"}
+                                    href={"https://www.helloasso.com/associations/ligams-tarn/adhesions/adesion-partenariat-2026-2027"}
                                     target={"_blank"} size={"xl"}
                                     leftSection={<IdentificationBadge size={30}/>}
                                     variant={"light"}>
@@ -52,7 +52,7 @@ export default function Page() {
                     </Text>
                     <Center w={"100%"}>
                         <Button component={"a"}
-                                href={"https://www.helloasso.com/associations/ligams-tarn/adhesions/adesion-partenariat-2025-2026"}
+                                href={"https://www.helloasso.com/associations/ligams-tarn/adhesions/adesion-partenariat-2026-2027"}
                                 target={"_blank"} size={"xl"}
                                 leftSection={<IdentificationBadge size={30}/>}
                                 variant={"light"}>

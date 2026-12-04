@@ -14,8 +14,8 @@ export default function Page() {
           <Stack gap="lg" className={classes.viewerBlock}>
             <Text size="lg">
               {lang === "oc"
-                ? "Ací, que podetz véder lo bilanç 2025."
-                : "Ici, vous pouvez voir le bilan 2025."}
+                ? "Ací, que podetz véder lo bilanç 2025 (version finala de 2026)."
+                : "Ici, vous pouvez voir le bilan 2025 (version finale de 2026)."}
             </Text>
             <div className={classes.viewerFrame}>
               <embed

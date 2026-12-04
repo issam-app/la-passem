@@ -31,14 +31,14 @@ const actus = [
     } ,
     {
       title: "Videos",
-      text: "Coma èra la passem Tarn?",
+      text: "Vidèos : coma èra la passem Tarn?",
       image: "/DETZ.png",
       button: "Videos de DETZ",
       buttonLink:"/videos",
     },
     {
        title: "Compte rendu AG 2025",
-       text: "Se prepara la seguida",
+       text: "Compte rendut de l'AG 2025 : se prepara la seguida",
        image: "/depart.jpg",
        button: "Compte-rendut de l'AG",
        buttonLink:"/AG"    
@@ -54,8 +54,16 @@ interface ItemProps {
 }
 
 function Item({ text, button, buttonLink, image }: ItemProps) {
+  const openLink = (e: React.MouseEvent) => {
+    if (!buttonLink || (e.target as HTMLElement).closest("a")) return;
+    if (buttonLink.startsWith("/")) window.location.href = buttonLink;
+    else window.open(buttonLink, "_blank");
+  };
+
   return (
     <Flex
+      onClick={openLink}
+      style={{ cursor: buttonLink ? "pointer" : undefined }}
       p={"xl"}
       h={"100%"}
       justify={{ base: "center", sm: "space-between" }}
@@ -67,6 +75,8 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         w={"auto"}
         visibleFrom={"sm"}
         src={"/bandeau_1.jpg"}
+        maw={"25%"}
+        fit={"cover"}
         alt={"bandeau 1"}
       />
       <Group
@@ -74,10 +84,11 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         visibleFrom={"sm"}
         justify={"center"}
         align={"center"}
-        wrap={"wrap"}
+        wrap={"nowrap"}
         gap={"xl"}
+        style={{ flex: 1, minWidth: 0 }}
       >
-        <Image src={image} h="80%" w={"auto"} alt={"Image Actu"} />
+        <Image src={image} h="80%" w={"auto"} maw={"50%"} fit={"contain"} alt={"Image Actu"} />
         <Stack h="100%" w={"auto"} justify={"center"} align={"center"}>
           <ScrollArea.Autosize mah="70%" maw={400}>
             <Text ta="center" size={"md"}>
@@ -138,6 +149,8 @@ function Item({ text, button, buttonLink, image }: ItemProps) {
         w={"auto"}
         visibleFrom={"sm"}
         src={"/bandeau_2.jpg"}
+        maw={"25%"}
+        fit={"cover"}
         alt={"bandeau 2"}
       />
     </Flex>
